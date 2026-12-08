@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Custom_Trace" data-name="Custom Trace" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #fdfdff;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-2 {
+        fill: #707070;
+      }
+    </style>
+  </defs>
+  <rect class="cls-1" width="800" height="800"/>
+  <path class="cls-2" d="M733.33,403c0-184.97-150-335.15-333.33-335.15S66.67,218.03,66.67,403c0,167.24,122,306.05,281.33,331.14v-234.14h-85v-97h85v-73.67c0-83.66,49.58-129.66,125.79-129.66,36.27,0,74.21,6.33,74.21,6.33v82h-41.85c-41.2,0-54.15,25.67-54.15,52v63h92.67l-15,97h-77.67v234.14c78.55-12.45,150.07-52.67,201.66-113.39C705.25,560.03,733.51,482.79,733.33,403Z"/>
+</svg>

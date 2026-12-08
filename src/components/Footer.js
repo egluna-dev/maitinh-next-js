@@ -67,7 +67,7 @@ const Footer = () => {
                 <Box as="div" sx={styles.content}>
                     <Box as="div" sx={{ display: 'flex', flexDirection: 'column' }}>
                         <Logo src="/logos/linkedin-svgrepo-custom.svg" path="https://www.linkedin.com/company/laluna-early-intervention-services" width={60} height={20} target="_blank" rel="noopener noreferrer" alt='LinkedIn Logo' />
-                        <Logo src="/logos/FB_outline.svg" path="https://www.facebook.com/profile.php?id=61597417258240" width={60} height={20} target="_blank" rel="noopener noreferrer" style={styles.footerLink} />
+                        <Logo src="/logos/FB_logo_grey.svg" path="https://www.facebook.com/profile.php?id=61597417258240" width={60} height={20} target="_blank" rel="noopener noreferrer" style={styles.footerLink} />
                     </Box>
                     <Logo src='/logos/LaLuna_Logo_Full_White.svg' sx={styles.footerLink} path="#top" height={125} width={125} alt="Mai Tinh Nguyen" />
                     <Logo src="/SVG/to_top.svg" sx={styles.footerLink} path="#top" height={75} width={75} alt="Back to Top" />
