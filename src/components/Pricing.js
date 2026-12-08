@@ -1,5 +1,5 @@
 /** @jsxImportSource theme-ui */
-import { Container } from "theme-ui";
+import { Container, Link } from "theme-ui";
 import Image from "next/image";
 import { ImArrowRight2 } from "react-icons/im";
 
@@ -15,7 +15,7 @@ export default function PricingSection() {
             marginTop: '-1.5rem',
             padding: '3.5rem 1rem 3rem 1rem',
             borderRadius: '15px',
-            zIndex: '-5',
+            zIndex: '0',
         },
         contentCard: {
             marginTop: '1rem',
@@ -67,7 +67,20 @@ export default function PricingSection() {
                 bottom: '2px',
                 marginLeft: '1rem'
             }
-        }
+        },
+        links: {
+            color: "primary_blue",
+            textDecoration: "underline",
+            textUnderlineOffset: "3px",
+            transition: "all 200ms ease-in-out",
+            cursor: "pointer",
+            zIndex: "100",
+            '&:hover': {
+                color: 'primary_dark',
+                textDecoration: 'underline 2px solid orange',
+                textUnderlineOffset: '3px',
+            }
+        },
     }
 
     return (
@@ -75,6 +88,8 @@ export default function PricingSection() {
             <div style={styles.contentCard}>
                 <h3>Location and Pricing</h3>
                 <h5>Centre-Based Sessions – Noble Park, Melbourne</h5>
+                <p>Pricing starts at $160 per session with each session lasting 60 minutes. Please <Link href="#contact" sx={styles.links}>contact</Link> using the form below for a more detailed quote. </p>
+                <p>For clients without NDIS funding, we offer reasonably priced options to ensure accessibility to our services.</p>
                 <p>
                     Families are welcome to bring their children to our intervention location in Noble Park, VIC for individualised learning and developmental support sessions.
                 </p>

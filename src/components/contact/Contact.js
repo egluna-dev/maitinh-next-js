@@ -51,7 +51,7 @@ export default function ContactSection() {
     }
 
     return (
-        <Container sx={styles.container}>
+        <Container sx={styles.container} id="contact">
             <div style={styles.contentCard}>
                 <h3>Contact</h3>
                 

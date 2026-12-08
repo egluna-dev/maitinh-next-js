@@ -78,10 +78,7 @@ export default function Header() {
                         <Link
                             key={index}
                             sx={styles.navLink}
-                            activeClass="active"
                             to={item.path}
-                            spy={true}
-                            smooth={true}
                             offset={-70}
                             duration={500}
                         >

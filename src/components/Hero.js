@@ -72,10 +72,9 @@ export default function HeroSection() {
                 <Text sx={styles.p}>La Luna Early Intervention Services provides individualised educational and developmental support for children aged 0 to 10 years with disabilities, developmental delays, and additional learning needs.</Text>
                 <Button sx={styles.button} variant="secondary">
                     <Link 
-                        activeClass="active"
                         href="#services"
-                        spy={true}
-                        smooth={true}
+                        spy="true"
+                        smooth="true"
                         offset={-70}
                         duration={500}>Learn More</Link><BiDownArrow 
                     />

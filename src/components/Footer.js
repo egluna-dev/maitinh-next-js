@@ -1,6 +1,6 @@
 /** @jsxImportSource theme-ui */
-import Logo from "components/Logo";
-import { Container, Box } from "theme-ui";
+import Logo from "components/Logo"
+import { Container, Box, Link } from "theme-ui"
 
 const now = new Date()
 const currentYear = now.getFullYear()
@@ -21,7 +21,7 @@ const Footer = () => {
             padding: '3rem 2rem',
             borderRadius: '15px',
             boxShadow: '0.5px 0.5px 10px 0.5px rgba(0, 0, 0, 0.2)',
-            zIndex: '-7',
+            zIndex: '0',
             color: 'background_light',
             '@media screen and (min-width: 720px)': {
                 minHeight: '30vh'
@@ -66,8 +66,8 @@ const Footer = () => {
             <Container sx={styles.container}>
                 <Box as="div" sx={styles.content}>
                     <Box as="div" sx={{ display: 'flex', flexDirection: 'column' }}>
-                        <a href="tel:0477555555" style={styles.footerLink}>Phone</a>
-                        <a href="mailto:email@test.com" style={styles.footerLink}>Email</a>
+                        <Logo src='/logos/linkedin-svgrepo-custom.svg' path="https://www.linkedin.com/company/laluna-early-intervention-services" width={60} height={20} target="_blank" rel="noopener noreferrer" alt='LinkedIn Logo' />
+                        {/* <Link href="mailto:email@test.com" style={styles.footerLink}>Facebook</Link> */}
                     </Box>
                     <Logo src='/logos/LaLuna_Logo_Full_White.svg' sx={styles.footerLink} path="#top" height={125} width={125} alt="Mai Tinh Nguyen" />
                     <Logo src="/SVG/to_top.svg" sx={styles.footerLink} path="#top" height={75} width={75} alt="Back to Top" />

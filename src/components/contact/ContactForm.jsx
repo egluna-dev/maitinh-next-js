@@ -221,16 +221,16 @@ export default function ContactForm() {
             <Box as="form" onSubmit={handleFormSubmit} sx={styles.contactForm}>
                 <p>* required field</p>
                 <Box sx={styles.formNames}>
-                    <FormInput type="text" name="firstName" placeholder="First name *" required />
-                    <FormInput type="text" name="lastName" placeholder="Last name" />
+                    <FormInput type="text" name="firstName" placeholder="First name *" autoComplete="true" required />
+                    <FormInput type="text" name="lastName" placeholder="Last name" autoComplete="true"/>
                 </Box>
-                <FormInput type="email" name="email" placeholder="Email *" required />
+                <FormInput type="email" name="email" placeholder="Email *" autoComplete="true" required />
                 <ValidationError prefix="Email" field="email" errors={state.errors} />
-                <FormInput type="text" name="subject" placeholder="Subject *" required />
+                <FormInput type="text" name="subject" placeholder="Subject *" autoComplete="true" required />
                 <Box sx={{display: "none"}}>
-                    <FormInput type="text" name="_gotcha" placeholder="Leave this field empty" />
+                    <FormInput type="text" name="_gotcha" placeholder="Leave this field empty" autoComplete="true" />
                 </Box>
-                <Box as="textarea" name="message" id="contact-form" placeholder="Message *" cols="30" rows="10" maxLength="200" required></Box>
+                <Box as="textarea" name="message" id="contact-form" placeholder="Message *" cols="30" rows="10" maxLength="200" autoComplete="true" required></Box>
                 <ValidationError prefix="Message" field="message" errors={state.errors} />
                 <Box as="button" mr={2} type="submit" disabled={state.submitting} sx={styles.submitButton}>
                     {state.submitting ? 'Sending...' : 'Submit'}
